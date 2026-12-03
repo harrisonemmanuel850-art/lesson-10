@@ -1,0 +1,83 @@
+ /* body{
+    height: 1000px;
+}
+.top-border{
+    font-size: 50px;
+    color: blue;
+    /* border-style: double; 
+    border-width: 10px;
+     border-color: blue; */
+     /* border: 10px double blue; */
+     /* border-top-style: 10px; */
+     /* border-top-style: solid ;
+     border-top-width:10px ;
+     border-top-color:blue ; */
+    }
+    /* .right-border{
+        font-size: 50px;
+        color: darkgreen;
+
+        border-right-style: dotted;
+        border-right-width: 100px ;
+        border-right-color:darkgreen; */
+    }
+    /* .left-border{
+        font-size: 50px;
+        color: darkgoldenrod;
+
+       border-rightt-style:dashed;
+        border-right-width: 100px ;
+        border-right-color:darkgoldenrod; */
+
+    }
+    /* .bottom-border{
+        font-size: 50px;
+        color: darkmagenta;
+
+        border-right-style:double;
+        border-right-width: 100px ;
+        border-right-color:darkmagenta */
+     } */
+  */
+
+
+
+
+body{
+    height: 1000px;
+}
+
+    .top-border{
+    font-size:50px;
+    color: aqua;
+    background-color: aliceblue;
+    border-top-style:solid ;
+    border-top-width:10px ;
+    border-top-color:darkgreen ;
+}
+
+.left-border{
+    font-size:50px;
+    color: aqua;
+    background-color: aliceblue;
+    border-left-style:solid ;
+    border-left-width:100px ;
+    border-left-color:darkcyan ;
+}
+
+.right-border{
+    font-size:50px;
+    color: aqua;
+    background-color: aliceblue;
+    border-right-style:solid ;
+    border-right-width:100px ;
+    border-right-color:darkorange ;
+}
+.bottom-border{
+    font-size:50px;
+    color: aqua;
+    background-color: aliceblue;
+    border-bottom-style:solid ;
+    border-bottom-width:10px ;
+    border-bottom-color:darkkhaki ;
+}
